@@ -1,0 +1,229 @@
+
+      canvas{
+
+           position: fixed;
+           top: 0;
+           left: 0;
+       }
+
+       * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        /* canvas{
+
+           position: fixed;
+           top: 0;
+           left: 0;
+       } */
+
+        body {
+            height: 100vh;
+            width: 100vw;
+
+        }
+
+        #page1 {
+            height: 100vh;
+            width: 100vw;
+            background-color: #F5E31A;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+
+
+        }
+
+        #page1 h1 {
+            font-size: 4vw;
+            line-height: 5vw;
+            font-family: "Permanent Marker", serif;
+            font-weight: lighter;
+            font-style: normal;
+        }
+
+        #page2 {
+            height: 100vh;
+            width: 100vw;
+            /* background-color: #4f4d3d; */
+            background-image: url('https://favim.com/pd/s2/orig/36/change-gif-people-promises-words-Favim.com-298027.gif');
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            flex-direction: column;
+            background-size: cover;
+            background-position: center;
+            transition: all ease 0.5s;
+
+
+
+
+        }
+        .elem{
+
+            width: 100%;
+            position: relative;
+            cursor: pointer;
+
+
+        }
+
+        .elem h2{
+            font-size: 7.5vw;
+            text-transform: uppercase;
+            font-weight: 100;
+            position: relative;
+            z-index: 9;
+            line-height: 5.5vw;
+
+        }
+        .elem .moving{
+           background-color: #F5E31A;
+            width: 100%;
+            white-space: nowrap;
+            position: absolute;
+            top: 50%;
+            padding: 8px 0px;
+            transform: translate(0,-45%) scaleY(0);
+            transition: all ease .5s;
+            overflow: hidden;
+
+
+        }
+
+        .elem .moving .moving-in{
+
+
+            display: inline-block;
+
+            white-space: nowrap;
+             animation: moving 5s ease-in-out .2s infinite ;
+
+        }
+
+        .elem .moving .moving-in h5{
+
+
+             color: #111;
+                 font-family: 'Courier New', Courier, monospace;
+                   text-transform: uppercase;
+                   font-family: sans-serif;
+
+            display: inline-block;
+            font-size: 20px;
+            margin-right: 35px;
+            transition: all ease 0.5s;
+           transition-delay: .2s;
+            opacity: 0;
+
+        }
+
+        .elem:hover .moving{
+
+           transform: translate(0,-45%) scaleY(1);
+       }
+       .elem:hover .moving h5{
+
+          opacity: 1;
+       }
+       .elem:hover h2{
+        font-style: italic;
+       }
+
+
+
+        @keyframes moving {
+            form{
+              transform: translateX(0);
+            }
+            to{
+                transform: translateX(-100%);
+            }
+
+        }
+
+
+        #page3 {
+            height: 100vh;
+            width: 100vw;
+            background-color: #beb76c;
+
+        }
+
+        #loader {
+            height: 100vh;
+            width: 100%;
+            background-color: #F5E31A;
+            position: fixed;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            z-index: 99;
+            /* display: none; */
+        }
+
+        #loader h1 {
+            font-size: 4vw;
+            line-height: 5vw;
+
+            font-family: "Permanent Marker", serif;
+            font-weight: lighter;
+            font-style: normal;
+            position: relative;
+            z-index: 9;
+
+
+        }
+
+        #loader #yellow {
+            height: 100%;
+            width: 100%;
+            background-color: #F5E31A;
+            position: absolute;
+            z-index: 8;
+
+        }
+
+        #loader img {
+            height: 100%;
+            width: 100%;
+            position: absolute;
+            object-fit: cover;
+            z-index: 7;
+        }
+
+        #nav {
+            position: absolute;
+            width: 100%;
+            padding: 20px 40px;
+            background-color: #beb76c;
+            z-index: 108;
+        }
+
+        #main {
+            background-color: #000;
+        }
+        .elem .blur{
+            position: absolute;
+            width: 40%;
+
+            height: 100%;
+            left: 50%;
+            transform: translate(-50%,-50%);
+
+           z-index: 8;
+           background-color: #f5e31af7;
+        box-shadow: inset 5px 5px 15px 30px #F5E31A;
+
+
+
+
+
+
+        }
